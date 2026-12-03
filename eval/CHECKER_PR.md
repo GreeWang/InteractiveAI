@@ -45,4 +45,4 @@ Updated: 2026-10-21T16:08:56+0800 Asia/Shanghai
 
 ## Caveat
 
-Single-annotator gold labels; precision/recall here measure checker agreement with agent-authored fixtures, not inter-rater reliability.
+The fixtures have gold labels from a single annotator. Precision and recall measure how closely the checker agrees with those labels. Estimating inter-rater reliability requires independent annotations.
